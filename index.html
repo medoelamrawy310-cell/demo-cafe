@@ -215,8 +215,7 @@ button.btn,button.hchip,button.linklike{font-family:"IBM Plex Sans Arabic",Tahom
 button.hchip{background:transparent;cursor:pointer}
 button.hchip.wa{background:var(--wa);border-color:var(--wa);color:#06331A}
 button.linklike{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:start}
-.mbar a,.mbar button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;border-radius:12px;text-decoration:none;font:600 14px "IBM Plex Sans Arabic",sans-serif;color:#fff;border:1px solid rgba(255,255,255,.2);background:transparent;cursor:pointer}
-.mbar a.wa,.mbar button.wa{background:var(--wa);border-color:var(--wa);color:#06331A}
+
 .demo-note{flex-basis:100%;width:100%;margin-top:10px;font:600 13px "IBM Plex Sans Arabic",sans-serif;color:#8A4B1D;background:rgba(185,111,53,.12);border:1px solid rgba(185,111,53,.4);border-radius:10px;padding:9px 12px}
 .book .demo-note,footer .demo-note,.hero .demo-note{color:#FFE0BC;background:rgba(227,172,110,.14);border-color:rgba(227,172,110,.5)}
 .form .demo-note{color:#8A4B1D;background:rgba(185,111,53,.12);border-color:rgba(185,111,53,.4)}
@@ -242,9 +241,9 @@ footer .about{font-size:14.5px;line-height:1.85;margin-top:12px;max-width:40ch}
 
 /* شريط الموبايل */
 .mbar{position:fixed;inset-inline:0;bottom:0;z-index:40;display:none;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(36,22,16,.97);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.12)}
-.mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;border-radius:12px;text-decoration:none;font:600 14px "IBM Plex Sans Arabic",sans-serif;color:#fff;border:1px solid rgba(255,255,255,.2)}
-.mbar a svg{width:18px;height:18px}
-.mbar a.wa{background:var(--wa);border-color:var(--wa);color:#06331A}
+.mbar a,.mbar button{flex:1 1 0;min-width:0;height:48px;padding:0 8px;display:flex;align-items:center;justify-content:center;gap:7px;border-radius:12px;text-decoration:none;font:600 13.5px "IBM Plex Sans Arabic",sans-serif;color:#fff;border:1px solid rgba(255,255,255,.2);background:transparent;cursor:pointer;overflow:hidden;white-space:nowrap}
+.mbar svg{width:20px;height:20px;flex:none}
+.mbar a.wa,.mbar button.wa{background:var(--wa);border-color:var(--wa);color:#06331A}
 @media(max-width:820px){.mbar{display:flex}footer{padding-bottom:100px}}
 .skip{position:absolute;inset-inline-start:-9999px}
 .skip:focus{inset-inline-start:12px;top:12px;z-index:99;background:#fff;color:var(--esp);padding:10px 14px;border-radius:10px}
